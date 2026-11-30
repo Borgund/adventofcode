@@ -1,0 +1,13 @@
+{
+  "name": "aoc-2026",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "new": "bun scripts/new-day.ts",
+    "dev": "bun scripts/dev.ts",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
